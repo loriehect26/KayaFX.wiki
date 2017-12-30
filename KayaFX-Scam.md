@@ -1,0 +1,1 @@
+Being one of the highly trusted online trading platform, Kayafx offer you an opportunity to trust it after reading the  news and facts. If you have any query or doubt regarding our business tactics or working criteria then always feel free to come up with your queries to us. For more, contact us right now.  
